@@ -1,0 +1,30 @@
+<h3>Differnet Bindinh Types in angular</h3>
+<p>Interpolation</p>
+<h5>
+  Additional of 3 and 5 with Interpolation is {{3+5}}
+</h5>
+<h5>  Addition of 3 and 5 without Interpolation is 3+5</h5>
+<p>Welcome,{{name}}</p>
+<p> Your age is {{ age}}.</p>
+<p> Property Binding</p>
+
+<input type="text" [value]='name'/>
+<input type="text" [value]='age'/>
+
+<input type="text" [(ngModel)]="title1" name="title1"/><br>
+<h5>Title is {{title1}}</h5>
+<h5>Learning properties binding on {{classType}}</h5>
+<img [src]="images" height="50px" weight=""40px>
+
+<p>=======================</p>
+<p>Property Binding</p>
+<button [style.height.px]="btnheight" [style.width.px]="btnwidth">Click me</button>
+
+
+<p>=====================</p>
+<p>Event Binding</p>
+<button (click)="addProduct()">Add addProduct</button>
+<p>===============================</p>
+<p>Two way BInding</p>
+<input [value]="firstname" (input)="firstname=$event.target.value"/>
+<p>Welcome,{{firstname}}!</p>

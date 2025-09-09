@@ -1,0 +1,25 @@
+<div class="container p-5 bg-success mt-5">
+<button (click)="showfunction()" class="btn btn-light text-success">Exam Fees</button>
+  <p><strong>{{name1}}</strong></p>
+  <p><strong>DOB:</strong>{{dae1}}</p>
+<script>
+  function showfunction(){
+      let myMAp=new Map<string,Number>();
+      myMAp.set("money1",324),
+      myMAp.set("money2",455678),
+      myMAp.set("money3",4657980),
+      for(const value of myMAp.values()){
+        if(value<=45667){
+          console.warn("pay Money")
+        }
+        else{
+          console.log("successfully paid")
+        }
+      }
+     }
+</script>
+  <p><strong>{{name2}}</strong></p>
+  <p><strong>DOB:</strong>{{dae2}}</p>
+  <p><strong>{{name1}}</strong></p>
+  <p><strong>DOB:</strong>{{dae3}}</p>
+  </div>
